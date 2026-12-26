@@ -1,3 +1,5 @@
+> **DEPRECATED:** This repository is no longer maintained and has been archived.
+
 # minstyle.io-generator
 
 > Generator / Customizer for minstyle.io CSS framework.
